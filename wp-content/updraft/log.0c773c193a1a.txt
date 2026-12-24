@@ -1,0 +1,338 @@
+0000.001 (0) Opened log file at time: Tue, 10 Nov 2026 09:29:39 +0000 on http://localhost/steeldoorsaustin
+0000.006 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.14 WP: 7.1.4 PHP: 8.2.28 (apache2handler, Windows NT DESKTOP-LA9HVBO 10.0 build 19045 (Windows 10) AMD64) MySQL: 10.4.32-MariaDB (max packet size=33554432) WPLANG: en_US Server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.28 safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 80.5M | 82M) multisite: N openssl: OpenSSL 3.0.15 3 Sep 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.008 (0) Free space on disk containing Updraft's temporary directory: 34585.6 MB
+0000.035 (0) Tasks: Backup files: 1 (schedule: daily) Backup DB: 1 (schedule: daily)
+0000.044 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.049 (0) Semaphore (fd, wp_options) was stuck, set lock time to 2026-11-10 09:29:40
+0000.053 (0) Semaphore (fd, wp_options) reset to 1
+0000.056 (0) Set semaphore last lock (fd) time to 2026-11-10 09:29:40
+0000.058 (0) Semaphore lock (fd) complete
+0000.070 (0) Backup run: resumption=0, nonce=0c773c193a1a, file_nonce=0c773c193a1a begun at=1794302979 (1s ago), job type=backup
+0000.077 (0) Scheduling a resumption (1) after 300 seconds (1794303280) in case this run gets aborted
+0000.103 (0) Checking if we have a zip executable available
+0000.108 (0) Creation of backups of directories: beginning
+0000.120 (0) Beginning creation of dump of plugins (split every: 25 MB)
+0004.063 (0) Total entities for the zip file: 1265 directories, 6114 files (0 skipped as non-modified), 91.7 MB
+0004.081 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0004.303 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins.zip.tmp: 100 files added (on-disk size: 231.7 KB)
+0004.399 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins.zip.tmp: 200 files added (on-disk size: 231.7 KB)
+0004.495 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins.zip.tmp: 300 files added (on-disk size: 231.7 KB)
+0004.595 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins.zip.tmp: 400 files added (on-disk size: 231.7 KB)
+0004.685 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins.zip.tmp: 500 files added (on-disk size: 231.7 KB)
+0004.705 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): possibly approaching split limit (22.6 MB, 519 (520) files added so far); last ratio: 1; re-opening (prior size: 231.7 KB)
+0020.038 (0) Zip size is at/near split limit (8.1 MB / 25 MB) - bumping index (from: 0)
+0020.264 (0) Creating zip file manifest (backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins.zip.list-temp.tmp)
+0020.278 (0) Successfully created zip file manifest (size: 42553)
+0020.286 (0) Created plugins zip (0) - 8344.7 KB in 19.9 s (419.1 KB/s) (checksums: sha1: 6e1cb45192acbc24ba37c16bee47412297c4ce9d, sha256: db9f02d2e50073e9d56712e44f3978a7ec12d40f2e89dddc31daca36dcacd466)
+0020.302 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0020.304 (0) No remote despatch: user chose no remote backup service
+0020.307 (0) Recording as successfully uploaded: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins.zip
+0020.313 (0) Deleting zip manifest (backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins.zip.list.tmp)
+0020.317 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0020.387 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 600 files added (on-disk size: 0 KB)
+0020.468 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 700 files added (on-disk size: 0 KB)
+0020.547 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 800 files added (on-disk size: 0 KB)
+0020.639 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 900 files added (on-disk size: 0 KB)
+0020.745 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 1000 files added (on-disk size: 0 KB)
+0020.837 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 1100 files added (on-disk size: 0 KB)
+0020.939 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 1200 files added (on-disk size: 0 KB)
+0021.039 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 1300 files added (on-disk size: 0 KB)
+0021.132 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 1400 files added (on-disk size: 0 KB)
+0021.221 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 1500 files added (on-disk size: 0 KB)
+0021.240 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (20.6 MB, 6114 files batched, 1001 (1521) added so far); re-opening (prior size: 0 KB)
+0028.195 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 1600 files added (on-disk size: 7481.4 KB)
+0028.291 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 1700 files added (on-disk size: 7481.4 KB)
+0028.385 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 1800 files added (on-disk size: 7481.4 KB)
+0028.476 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 1900 files added (on-disk size: 7481.4 KB)
+0028.574 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 2000 files added (on-disk size: 7481.4 KB)
+0028.668 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 2100 files added (on-disk size: 7481.4 KB)
+0028.767 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 2200 files added (on-disk size: 7481.4 KB)
+0028.848 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 2300 files added (on-disk size: 7481.4 KB)
+0028.936 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 2400 files added (on-disk size: 7481.4 KB)
+0029.025 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 2500 files added (on-disk size: 7481.4 KB)
+0029.049 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (19.2 MB, 6114 files batched, 1001 (2522) added so far); re-opening (prior size: 7481.4 KB)
+0038.228 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 2600 files added (on-disk size: 13100.5 KB)
+0038.322 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 2700 files added (on-disk size: 13100.5 KB)
+0038.418 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 2800 files added (on-disk size: 13100.5 KB)
+0038.510 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 2900 files added (on-disk size: 13100.5 KB)
+0038.600 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 3000 files added (on-disk size: 13100.5 KB)
+0038.686 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 3100 files added (on-disk size: 13100.5 KB)
+0038.773 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 3200 files added (on-disk size: 13100.5 KB)
+0038.871 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 3300 files added (on-disk size: 13100.5 KB)
+0038.969 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 3400 files added (on-disk size: 13100.5 KB)
+0039.062 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 3500 files added (on-disk size: 13100.5 KB)
+0039.090 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (11.2 MB, 6114 files batched, 1001 (3523) added so far); re-opening (prior size: 13100.5 KB)
+0051.721 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 3600 files added (on-disk size: 16827.6 KB)
+0051.817 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 3700 files added (on-disk size: 16827.6 KB)
+0051.909 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 3800 files added (on-disk size: 16827.6 KB)
+0051.990 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 3900 files added (on-disk size: 16827.6 KB)
+0052.088 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 4000 files added (on-disk size: 16827.6 KB)
+0052.192 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 4100 files added (on-disk size: 16827.6 KB)
+0052.291 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 4200 files added (on-disk size: 16827.6 KB)
+0052.384 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 4300 files added (on-disk size: 16827.6 KB)
+0052.467 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 4400 files added (on-disk size: 16827.6 KB)
+0052.570 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 4500 files added (on-disk size: 16827.6 KB)
+0052.598 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (5.9 MB, 6114 files batched, 1001 (4524) added so far); re-opening (prior size: 16827.6 KB)
+0056.991 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 4600 files added (on-disk size: 18622.9 KB)
+0057.071 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 4700 files added (on-disk size: 18622.9 KB)
+0057.149 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 4800 files added (on-disk size: 18622.9 KB)
+0057.235 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 4900 files added (on-disk size: 18622.9 KB)
+0057.323 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 5000 files added (on-disk size: 18622.9 KB)
+0057.408 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 5100 files added (on-disk size: 18622.9 KB)
+0057.497 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 5200 files added (on-disk size: 18622.9 KB)
+0057.585 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 5300 files added (on-disk size: 18622.9 KB)
+0057.665 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 5400 files added (on-disk size: 18622.9 KB)
+0057.766 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 5500 files added (on-disk size: 18622.9 KB)
+0057.794 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (8.1 MB, 6114 files batched, 1001 (5525) added so far); re-opening (prior size: 18622.9 KB)
+0064.678 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 5600 files added (on-disk size: 22434.3 KB)
+0064.767 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 5700 files added (on-disk size: 22434.3 KB)
+0064.847 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 5800 files added (on-disk size: 22434.3 KB)
+0064.930 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 5900 files added (on-disk size: 22434.3 KB)
+0065.023 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 6000 files added (on-disk size: 22434.3 KB)
+0065.123 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.tmp: 6100 files added (on-disk size: 22434.3 KB)
+0067.025 (0) Creating zip file manifest (backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.list-temp.tmp)
+0067.113 (0) Successfully created zip file manifest (size: 485005)
+0067.636 (0) Created plugins zip (1) - 23687 KB in 47.3 s (500.3 KB/s) (sha1: 95477edfb5600a5b4b04a4661a88b019c9234d78, sha256: 209f0ba40e213c1093ba46e05cda35d50e5cc2553ff61e1792bad63511f0f3e4)
+0067.640 (0) Deleting old temporary file: log.59e80722c147-browser.txt
+0067.661 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0067.664 (0) No remote despatch: user chose no remote backup service
+0067.666 (0) Recording as successfully uploaded: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip
+0067.672 (0) Deleting zip manifest (backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip.list.tmp)
+0067.675 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0067.686 (0) Beginning creation of dump of themes (split every: 25 MB)
+0068.576 (0) Total entities for the zip file: 385 directories, 1160 files (0 skipped as non-modified), 35.7 MB
+0068.678 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0068.760 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0068.857 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0068.965 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0069.062 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip.tmp: 500 files added (on-disk size: 0 KB)
+0069.152 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip.tmp: 600 files added (on-disk size: 0 KB)
+0069.250 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip.tmp: 700 files added (on-disk size: 0 KB)
+0069.336 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25.1 MB, 1160 files batched, 789 (789) added so far); re-opening (prior size: 0 KB)
+0078.670 (0) A useful amount of data was added after this amount of zip processing: 11.6 s (normalised: 11.6 s, rate: 2208.2 KB/s)
+0078.706 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip.tmp: 800 files added (on-disk size: 10257.3 KB)
+0078.797 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip.tmp: 900 files added (on-disk size: 10257.3 KB)
+0078.900 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip.tmp: 1000 files added (on-disk size: 10257.3 KB)
+0078.990 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip.tmp: 1100 files added (on-disk size: 10257.3 KB)
+0082.569 (0) Creating zip file manifest (backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip.list-temp.tmp)
+0082.581 (0) Successfully created zip file manifest (size: 91386)
+0083.012 (0) Created themes zip (0) - 20068.2 KB in 15.3 s (1310.3 KB/s) (sha1: b5835883e19c9f094de5ec55a1e4adb839f9cbd4, sha256: 55623f754f68c5a7cb2693793794d475327fd7a83602a0ef2b10f38ac65c4d4f)
+0083.025 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0083.027 (0) No remote despatch: user chose no remote backup service
+0083.029 (0) Recording as successfully uploaded: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip
+0083.035 (0) Deleting zip manifest (backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip.list.tmp)
+0083.038 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0083.052 (0) Exclusion option setting (uploads): 
+0083.054 (0) Looking for candidates to backup in: C:\xampp\htdocs\steeldoorsaustin/wp-content/uploads
+0083.057 (0) finding files: 2025: adding to list (1)
+0083.059 (0) finding files: 2026: adding to list (2)
+0083.062 (0) finding files: astra-docs: adding to list (3)
+0083.065 (0) finding files: wp-file-manager-pro: adding to list (4)
+0083.067 (0) finding files: wpcf7_uploads: adding to list (5)
+0083.070 (0) Beginning creation of dump of uploads (split every: 25 MB)
+0083.183 (0) Total entities for the zip file: 22 directories, 228 files (0 skipped as non-modified), 9.3 MB
+0083.260 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-uploads.zip.tmp: 100 files added (on-disk size: 0 KB)
+0083.338 (0) Zip: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-uploads.zip.tmp: 200 files added (on-disk size: 0 KB)
+0085.692 (0) Creating zip file manifest (backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-uploads.zip.list-temp.tmp)
+0085.700 (0) Successfully created zip file manifest (size: 11712)
+0085.912 (0) Created uploads zip (0) - 9529.9 KB in 2.8 s (3365 KB/s) (sha1: 5635b2a1e9b40aa0db625d5ab2f8fef3dca19f14, sha256: 88b5dd839ca3a962ca4e8726e99072e55265e271fdee25829b23a66d1e0e22fa)
+0085.922 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0085.924 (0) No remote despatch: user chose no remote backup service
+0085.927 (0) Recording as successfully uploaded: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-uploads.zip
+0085.933 (0) Deleting zip manifest (backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-uploads.zip.list.tmp)
+0085.937 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0085.944 (0) No backup of mu-plugins: excluded by user's options
+0085.949 (0) Beginning backup of other directories found in the content directory (index: 0)
+0085.952 (0) Exclusion option setting (others): 
+0085.955 (0) Looking for candidates to backup in: C:\xampp\htdocs\steeldoorsaustin/wp-content
+0085.958 (0) finding files: index.php: adding to list (1)
+0085.961 (0) finding files: index.php-old: adding to list (2)
+0085.964 (0) finding files: plugins: skipping: this is the plugins directory
+0085.967 (0) finding files: plugins-old: adding to list (3)
+0085.970 (0) finding files: themes: skipping: this is the themes directory
+0085.972 (0) finding files: themes-old: adding to list (4)
+0085.975 (0) finding files: updraft: skipping: this is the updraft directory
+0085.978 (0) finding files: upgrade: adding to list (5)
+0085.980 (0) finding files: upgrade-temp-backup: adding to list (6)
+0085.983 (0) finding files: uploads: skipping: this is the uploads directory
+0085.999 (0) Total entities for the zip file: 5 directories, 3 files (0 skipped as non-modified), 0 MB
+0086.037 (0) Creating zip file manifest (backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-others.zip.list-temp.tmp)
+0086.041 (0) Successfully created zip file manifest (size: 90)
+0086.059 (0) Created others zip (0) - 0.9 KB in 0.1 s (14.6 KB/s) (sha1: 8fd08e92e55217fb2dd85e8586fa1a2d97dcc74a, sha256: 627a3df4f92e71c6974754b1462a2b442eb0e0e54b561cfca38dd4aec1024e3c)
+0086.069 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0086.072 (0) No remote despatch: user chose no remote backup service
+0086.075 (0) Recording as successfully uploaded: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-others.zip
+0086.080 (0) Deleting zip manifest (backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-others.zip.list.tmp)
+0086.084 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0086.102 (0) Saving backup status to database (elements: 9)
+0086.110 (0) Beginning creation of database dump (WordPress DB)
+0086.117 (0) SQL compatibility mode is now: NO_ZERO_IN_DATE,NO_ENGINE_SUBSTITUTION
+0086.187 (0) Table wp_options: Total expected rows (via COUNT): 378
+0086.190 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0086.227 (0) Table wp_options: Rows added in this batch (next record: 246008): 373 (uncompressed bytes in this segment=455053) in 0.07 seconds
+0086.248 (0) Table wp_options: finishing file(s) (2, 50.4 KB)
+0086.264 (0) Table wp_users: Total expected rows (via COUNT): 1
+0086.266 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0086.272 (0) Table wp_users: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1217) in 0.02 seconds
+0086.287 (0) Table wp_users: finishing file(s) (2, 0.6 KB)
+0086.307 (0) Table wp_usermeta: Total expected rows (via COUNT): 43
+0086.309 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0086.317 (0) Table wp_usermeta: Rows added in this batch (next record: 46): 43 (uncompressed bytes in this segment=4987) in 0.02 seconds
+0086.332 (0) Table wp_usermeta: finishing file(s) (2, 2.2 KB)
+0086.351 (0) Table wp_actionscheduler_actions: Total expected rows (via COUNT): 104
+0086.353 (0) Table is relatively small; fetch_rows will thus be: 200 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0086.363 (0) Table wp_actionscheduler_actions: Rows added in this batch (next record: 1106): 104 (uncompressed bytes in this segment=53504) in 0.02 seconds
+0086.380 (0) Table wp_actionscheduler_actions: finishing file(s) (2, 4.3 KB)
+0086.396 (0) Table wp_actionscheduler_claims: Total expected rows (via COUNT): 0
+0086.401 (0) Table wp_actionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=628) in 0.01 seconds
+0086.413 (0) Table wp_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+0086.429 (0) Table wp_actionscheduler_groups: Total expected rows (via COUNT): 3
+0086.431 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0086.437 (0) Table wp_actionscheduler_groups: Rows added in this batch (next record: 3): 3 (uncompressed bytes in this segment=705) in 0.02 seconds
+0086.449 (0) Table wp_actionscheduler_groups: finishing file(s) (2, 0.4 KB)
+0086.468 (0) Table wp_actionscheduler_logs: Total expected rows (via COUNT): 304
+0086.471 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0086.484 (0) Table wp_actionscheduler_logs: Rows added in this batch (next record: 2863): 304 (uncompressed bytes in this segment=27336) in 0.03 seconds
+0086.498 (0) Table wp_actionscheduler_logs: finishing file(s) (2, 3 KB)
+0086.523 (0) Table wp_commentmeta: Total expected rows (via COUNT): 0
+0086.529 (0) Table wp_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=634) in 0.02 seconds
+0086.546 (0) Table wp_commentmeta: finishing file(s) (2, 0.4 KB)
+0086.564 (0) Table wp_comments: Total expected rows (via COUNT): 0
+0086.571 (0) Table wp_comments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1466) in 0.02 seconds
+0086.585 (0) Table wp_comments: finishing file(s) (2, 0.5 KB)
+0086.606 (0) Table wp_links: Total expected rows (via COUNT): 0
+0086.611 (0) Table wp_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1027) in 0.02 seconds
+0086.626 (0) Table wp_links: finishing file(s) (2, 0.5 KB)
+0086.662 (0) Table wp_postmeta: Total expected rows (approximate): 3230
+0086.718 (0) Table wp_postmeta: Rows added in this batch (next record: 3775): 3341 (uncompressed bytes in this segment=342929) in 0.08 seconds
+0086.736 (0) Table wp_postmeta: finishing file(s) (2, 47.7 KB)
+0086.763 (0) Table wp_posts: Total expected rows (via COUNT): 382
+0086.766 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0086.816 (0) Table wp_posts: Rows added in this batch (next record: 495): 382 (uncompressed bytes in this segment=227222) in 0.07 seconds
+0086.833 (0) Table wp_posts: finishing file(s) (2, 36.3 KB)
+0086.847 (0) Table wp_term_relationships: Total expected rows (approximate): 53
+0086.855 (0) Table wp_term_relationships: Rows added in this batch (next record: 100000): 53 (uncompressed bytes in this segment=1450) in 0.01 seconds
+0086.869 (0) Table wp_term_relationships: finishing file(s) (2, 0.6 KB)
+0086.908 (0) Table wp_term_taxonomy: Total expected rows (via COUNT): 28
+0086.911 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0086.917 (0) Table wp_term_taxonomy: Rows added in this batch (next record: 28): 28 (uncompressed bytes in this segment=1944) in 0.04 seconds
+0086.932 (0) Table wp_term_taxonomy: finishing file(s) (2, 0.6 KB)
+0086.954 (0) Table wp_termmeta: Total expected rows (via COUNT): 0
+0086.960 (0) Table wp_termmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=607) in 0.02 seconds
+0086.976 (0) Table wp_termmeta: finishing file(s) (2, 0.4 KB)
+0086.993 (0) Table wp_terms: Total expected rows (via COUNT): 28
+0086.995 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0087.002 (0) Table wp_terms: Rows added in this batch (next record: 28): 28 (uncompressed bytes in this segment=2138) in 0.02 seconds
+0087.014 (0) Table wp_terms: finishing file(s) (2, 0.8 KB)
+0087.034 (0) Table wp_aioseo_cache: Total expected rows (via COUNT): 0
+0087.040 (0) Table wp_aioseo_cache: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=718) in 0.02 seconds
+0087.054 (0) Table wp_aioseo_cache: finishing file(s) (2, 0.4 KB)
+0087.099 (0) Table wp_cf7_views_entries: Total expected rows (via COUNT): 46
+0087.107 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0087.115 (0) Table wp_cf7_views_entries: Rows added in this batch (next record: 46): 46 (uncompressed bytes in this segment=20382) in 0.05 seconds
+0087.132 (0) Table wp_cf7_views_entries: finishing file(s) (2, 3.5 KB)
+0087.151 (0) Table wp_wpfm_backup: Total expected rows (via COUNT): 0
+0087.157 (0) Table wp_wpfm_backup: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=478) in 0.02 seconds
+0087.172 (0) Table wp_wpfm_backup: finishing file(s) (2, 0.3 KB)
+0087.190 (0) Table wp_wpmailsmtp_debug_events: Total expected rows (via COUNT): 2
+0087.192 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0087.198 (0) Table wp_wpmailsmtp_debug_events: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=1218) in 0.02 seconds
+0087.214 (0) Table wp_wpmailsmtp_debug_events: finishing file(s) (2, 0.6 KB)
+0087.235 (0) Table wp_wpmailsmtp_tasks_meta: Total expected rows (via COUNT): 1
+0087.238 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0087.242 (0) Table wp_wpmailsmtp_tasks_meta: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=704) in 0.02 seconds
+0087.260 (0) Table wp_wpmailsmtp_tasks_meta: finishing file(s) (2, 0.4 KB)
+0087.276 (0) Table wp_yoast_expiring_store: Total expected rows (approximate): 0
+0087.284 (0) Table wp_yoast_expiring_store: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=533) in 0.02 seconds
+0087.299 (0) Table wp_yoast_expiring_store: finishing file(s) (2, 0.3 KB)
+0087.322 (0) Table wp_yoast_indexable: Total expected rows (via COUNT): 151
+0087.324 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0087.343 (0) Table wp_yoast_indexable: Rows added in this batch (next record: 155): 151 (uncompressed bytes in this segment=86669) in 0.04 seconds
+0087.361 (0) Table wp_yoast_indexable: finishing file(s) (2, 10.1 KB)
+0087.376 (0) Table wp_yoast_indexable_hierarchy: Total expected rows (approximate): 149
+0087.385 (0) Table wp_yoast_indexable_hierarchy: Rows added in this batch (next record: 1000): 149 (uncompressed bytes in this segment=3256) in 0.02 seconds
+0087.399 (0) Table wp_yoast_indexable_hierarchy: finishing file(s) (2, 0.8 KB)
+0087.417 (0) Table wp_yoast_migrations: Total expected rows (via COUNT): 27
+0087.420 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0087.426 (0) Table wp_yoast_migrations: Rows added in this batch (next record: 27): 27 (uncompressed bytes in this segment=1268) in 0.02 seconds
+0087.439 (0) Table wp_yoast_migrations: finishing file(s) (2, 0.6 KB)
+0087.457 (0) Table wp_yoast_primary_term: Total expected rows (via COUNT): 0
+0087.464 (0) Table wp_yoast_primary_term: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=829) in 0.02 seconds
+0087.477 (0) Table wp_yoast_primary_term: finishing file(s) (2, 0.4 KB)
+0087.493 (0) Table wp_yoast_seo_links: Total expected rows (via COUNT): 0
+0087.497 (0) Table wp_yoast_seo_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1091) in 0.01 seconds
+0087.509 (0) Table wp_yoast_seo_links: finishing file(s) (2, 0.4 KB)
+0087.515 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_options.table.tmpr246009.gz (1/27/fopen): adding to final database dump
+0087.522 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_options.table.gz (2/27/fopen): adding to final database dump
+0087.525 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_users.table.tmpr2.gz (3/27/fopen): adding to final database dump
+0087.527 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_users.table.gz (4/27/fopen): adding to final database dump
+0087.530 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_usermeta.table.tmpr47.gz (5/27/fopen): adding to final database dump
+0087.533 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_usermeta.table.gz (6/27/fopen): adding to final database dump
+0087.536 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_actionscheduler_actions.table.tmpr1107.gz (7/27/fopen): adding to final database dump
+0087.539 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_actionscheduler_actions.table.gz (8/27/fopen): adding to final database dump
+0087.542 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_actionscheduler_claims.table.tmpr0.gz (9/27/fopen): adding to final database dump
+0087.544 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_actionscheduler_claims.table.gz (10/27/fopen): adding to final database dump
+0087.547 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_actionscheduler_groups.table.tmpr4.gz (11/27/fopen): adding to final database dump
+0087.550 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_actionscheduler_groups.table.gz (12/27/fopen): adding to final database dump
+0087.553 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_actionscheduler_logs.table.tmpr2864.gz (13/27/fopen): adding to final database dump
+0087.556 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_actionscheduler_logs.table.gz (14/27/fopen): adding to final database dump
+0087.558 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_commentmeta.table.tmpr0.gz (15/27/fopen): adding to final database dump
+0087.561 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_commentmeta.table.gz (16/27/fopen): adding to final database dump
+0087.563 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_comments.table.tmpr0.gz (17/27/fopen): adding to final database dump
+0087.566 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_comments.table.gz (18/27/fopen): adding to final database dump
+0087.568 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_links.table.tmpr0.gz (19/27/fopen): adding to final database dump
+0087.571 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_links.table.gz (20/27/fopen): adding to final database dump
+0087.573 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_postmeta.table.tmpr3776.gz (21/27/fopen): adding to final database dump
+0087.576 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_postmeta.table.gz (22/27/fopen): adding to final database dump
+0087.579 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_posts.table.tmpr496.gz (23/27/fopen): adding to final database dump
+0087.584 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_posts.table.gz (24/27/fopen): adding to final database dump
+0087.586 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_term_relationships.table.tmpr100001.gz (25/27/fopen): adding to final database dump
+0087.589 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_term_relationships.table.gz (26/27/fopen): adding to final database dump
+0087.592 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_term_taxonomy.table.tmpr29.gz (27/27/fopen): adding to final database dump
+0087.595 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_term_taxonomy.table.gz (28/27/fopen): adding to final database dump
+0087.598 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_termmeta.table.tmpr0.gz (29/27/fopen): adding to final database dump
+0087.601 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_termmeta.table.gz (30/27/fopen): adding to final database dump
+0087.603 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_terms.table.tmpr29.gz (31/27/fopen): adding to final database dump
+0087.606 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_terms.table.gz (32/27/fopen): adding to final database dump
+0087.609 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_aioseo_cache.table.tmpr0.gz (33/27/fopen): adding to final database dump
+0087.612 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_aioseo_cache.table.gz (34/27/fopen): adding to final database dump
+0087.614 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_cf7_views_entries.table.tmpr47.gz (35/27/fopen): adding to final database dump
+0087.617 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_cf7_views_entries.table.gz (36/27/fopen): adding to final database dump
+0087.620 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_wpfm_backup.table.tmpr0.gz (37/27/fopen): adding to final database dump
+0087.622 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_wpfm_backup.table.gz (38/27/fopen): adding to final database dump
+0087.625 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_wpmailsmtp_debug_events.table.tmpr3.gz (39/27/fopen): adding to final database dump
+0087.628 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_wpmailsmtp_debug_events.table.gz (40/27/fopen): adding to final database dump
+0087.630 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_wpmailsmtp_tasks_meta.table.tmpr2.gz (41/27/fopen): adding to final database dump
+0087.632 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_wpmailsmtp_tasks_meta.table.gz (42/27/fopen): adding to final database dump
+0087.635 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_yoast_expiring_store.table.tmpr1.gz (43/27/fopen): adding to final database dump
+0087.638 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_yoast_expiring_store.table.gz (44/27/fopen): adding to final database dump
+0087.640 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_yoast_indexable.table.tmpr156.gz (45/27/fopen): adding to final database dump
+0087.643 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_yoast_indexable.table.gz (46/27/fopen): adding to final database dump
+0087.645 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_yoast_indexable_hierarchy.table.tmpr1001.gz (47/27/fopen): adding to final database dump
+0087.649 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_yoast_indexable_hierarchy.table.gz (48/27/fopen): adding to final database dump
+0087.651 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_yoast_migrations.table.tmpr28.gz (49/27/fopen): adding to final database dump
+0087.654 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_yoast_migrations.table.gz (50/27/fopen): adding to final database dump
+0087.657 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_yoast_primary_term.table.tmpr0.gz (51/27/fopen): adding to final database dump
+0087.659 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_yoast_primary_term.table.gz (52/27/fopen): adding to final database dump
+0087.661 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_yoast_seo_links.table.tmpr0.gz (53/27/fopen): adding to final database dump
+0087.664 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db-table-wp_yoast_seo_links.table.gz (54/27/fopen): adding to final database dump
+0087.709 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db.gz: finished writing out complete database file (167 KB)
+0087.745 (0) Total database tables backed up: 27 (backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db.gz, size: 171083, sha1: 597c10bc5469337b11962ff92acc8d5a384ca2b4, sha256: 40f5d76473b301feecbb8d463e6433f6576b7ea34bbf743b70d846544671762f)
+0087.761 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins.zip: plugins: This file has already been successfully processed
+0087.763 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-plugins2.zip: plugins: This file has already been successfully processed
+0087.766 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-themes.zip: themes: This file has already been successfully processed
+0087.768 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-uploads.zip: uploads: This file has already been successfully processed
+0087.770 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-others.zip: others: This file has already been successfully processed
+0087.773 (0) backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db.gz: db: This file has not yet been successfully uploaded: will queue
+0087.775 (0) Saving backup history. Total backup size: 60.3 MB
+0087.782 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0087.792 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0087.795 (0) No remote despatch: user chose no remote backup service
+0087.798 (0) Recording as successfully uploaded: backup_2026-11-10-0929_Steel_Doors_Austin_0c773c193a1a-db.gz
+0087.804 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0087.806 (0) Resume backup (0c773c193a1a, 0): finish run
+0087.813 (0) Decremented the semaphore (fd) by 1
+0087.818 (0) Semaphore (fd) unlocked
+0087.820 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0087.830 (0) No email will/can be sent - the user has not configured an email address.
+0087.833 (0) The backup succeeded and is now complete

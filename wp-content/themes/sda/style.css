@@ -94,6 +94,18 @@ body { font-family: 'Outfit' !important; }
   border-color: #000 !important;
   box-shadow: none !important;
 }
+/* reCAPTCHA v2 checkbox: CF7 doesn't wrap it in a <p>, so give it the same gap as the other fields */
+#contact .wpcf7-form-control-wrap.recaptcha{
+  display: block;
+  margin-bottom: 1.2em;
+}
+#contact .wpcf7-form-control-wrap.recaptcha .g-recaptcha{
+  display: block;
+  line-height: 0;
+}
+#contact .wpcf7-form-control-wrap.recaptcha .g-recaptcha > div{
+  max-width: 100%;
+}
 #contact button{
 
 }
