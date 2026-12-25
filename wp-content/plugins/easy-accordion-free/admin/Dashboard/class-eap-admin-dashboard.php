@@ -285,7 +285,7 @@ if ( ! class_exists( 'Eab_Admin_Dashboard' ) ) {
 								'rating'            => $pl['rating'],
 								'num_ratings'       => $pl['num_ratings'],
 								'short_description' => $pl['short_description'],
-								'icons'             => $pl['icons']['2x'],
+								'icons'             => $pl['icons']['2x'] ?? $pl['icons']['1x'] ?? '',
 							);
 						}
 					}
@@ -584,6 +584,10 @@ if ( ! class_exists( 'Eab_Admin_Dashboard' ) ) {
 			if ( ! empty( $plugin_settings ) ) {
 				// Record whether the custom JS was saved by a user allowed to post unfiltered HTML.
 				$plugin_settings['custom_js_unfiltered_ok'] = current_user_can( 'unfiltered_html' ) ? 1 : 0;
+				// Custom CSS from a user without unfiltered_html keeps no markup (entities decoded first).
+				if ( isset( $plugin_settings['ea_custom_css'] ) && ! current_user_can( 'unfiltered_html' ) ) {
+					$plugin_settings['ea_custom_css'] = wp_strip_all_tags( html_entity_decode( (string) $plugin_settings['ea_custom_css'], ENT_QUOTES, 'UTF-8' ) );
+				}
 				update_option( $this->sp_eap_settings_key, $plugin_settings );
 			}
 			// update dashboard settings.

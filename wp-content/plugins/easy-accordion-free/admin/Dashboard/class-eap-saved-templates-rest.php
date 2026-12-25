@@ -226,8 +226,8 @@ if ( ! class_exists( 'EAP_Saved_Templates_Rest' ) ) {
 				array(
 					'post_type'    => $source->post_type,
 					'post_status'  => 'draft',
-					'post_title'   => $title,
-					'post_content' => 'sp_easy_accordion' === $source->post_type ? '' : $source->post_content,
+					'post_title'   => wp_slash( $title ),
+					'post_content' => 'sp_easy_accordion' === $source->post_type ? '' : wp_slash( $source->post_content ),
 				),
 				true
 			);

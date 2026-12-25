@@ -185,7 +185,8 @@ class Blocks_Init {
 			}
 
 			// Extract customCss if it exists.
-			$ea_custom_css = isset( $settings['ea_custom_css'] ) ? trim( $settings['ea_custom_css'] ) : '';
+			// Printed inside a <style> element: no markup may survive.
+			$ea_custom_css = isset( $settings['ea_custom_css'] ) ? trim( wp_strip_all_tags( $settings['ea_custom_css'] ) ) : '';
 			$focus_style   = isset( $settings['eap_focus_style'] ) ? $settings['eap_focus_style'] : false;
 
 			$inline_style = '';
@@ -277,7 +278,12 @@ class Blocks_Init {
 		}
 		$keys = get_option( 'sp_eab_post_transients', array() );
 		foreach ( $keys as $key ) {
-			delete_transient( $key ); // Delete query cache.
+			// Delete query cache, from the store Blocks_Helper::set_transient() wrote it to.
+			if ( is_multisite() ) {
+				delete_site_transient( $key );
+			} else {
+				delete_transient( $key );
+			}
 		}
 		delete_option( 'sp_eab_post_transients' );
 		// Build transient key for this post.

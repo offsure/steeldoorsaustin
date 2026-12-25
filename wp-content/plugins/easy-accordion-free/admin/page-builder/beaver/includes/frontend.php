@@ -122,7 +122,7 @@ function eap_beaver_get_template_dynamic_css( $template_id ) {
 			$inline_style = $dynamic_assets[0] ?? '';
 
 			if ( ! empty( $inline_style ) ) {
-				$output .= '<style id="sp-eab-css-' . esc_attr( $template_id ) . '">' . $inline_style . '</style>';
+				$output .= '<style id="sp-eab-css-' . esc_attr( $template_id ) . '">' . str_ireplace( '</style', '<\/style', $inline_style ) . '</style>';
 			}
 
 			$unique_id = wp_rand( 1000, 9999 );

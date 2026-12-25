@@ -111,6 +111,23 @@ class Easy_Accordion_Free_Post_Type {
 				'show_ui'             => $is_user_capable,
 				'show_in_admin_bar'   => false,
 				'show_in_rest'        => true,
+				// Group settings are printed into admin screens and CSS: only users with the
+				// plugin's UI permission may write them, also through REST and XML-RPC.
+				// Setting `capabilities` turns map_meta_cap off unless it is set too.
+				'capabilities'        => array(
+					'edit_posts'             => $capability,
+					'edit_others_posts'      => $capability,
+					'edit_published_posts'   => $capability,
+					'edit_private_posts'     => $capability,
+					'publish_posts'          => $capability,
+					'delete_posts'           => $capability,
+					'delete_others_posts'    => $capability,
+					'delete_published_posts' => $capability,
+					'delete_private_posts'   => $capability,
+					'read_private_posts'     => $capability,
+					'create_posts'           => $capability,
+				),
+				'map_meta_cap'        => true,
 				'menu_position'       => apply_filters( 'sp_easy_accordion_menu_position', 116 ),
 				'menu_icon'           => $menu_icon,
 				'rewrite'             => false,

@@ -7,7 +7,7 @@
  * Author URI:  https://shapedplugin.com/
  * License:     GPL-2.0+
  * License URI: http://www.gnu.org/licenses/gpl-2.0.txt
- * Version:     3.2.0
+ * Version:     3.2.4
  * Requires at least: 5.9
  * Requires PHP: 7.4
  * Text Domain: easy-accordion-free
@@ -63,7 +63,7 @@ class SP_EASY_ACCORDION_FREE {
 	 *
 	 * @var string
 	 */
-	public $version = '3.2.0';
+	public $version = '3.2.4';
 
 	/**
 	 * The name of the plugin.
@@ -413,20 +413,38 @@ function sp_easy_accordion() {
 	$plugin->loader->run();
 
 	if ( is_admin() ) {
-		/**
-		 * Shared ShapedPlugin BFCM notice. Only one notice renders even when
-		 * several ShapedPlugin free plugins are active.
-		 */
-		require_once SP_EA_PATH . 'admin/views/notices/shapedplugin-bfcm-notice.php';
+		// Shared ShapedPlugin offer notice.
+		require_once SP_EA_PATH . 'admin/views/notices/offer-notice/shapedplugin-offer-notice.php';
 
-		ShapedPlugin_BFCM_Notice_2026::register(
-			array(
-				'slug'       => 'easy-accordion-free',
-				'name'       => 'Easy Accordion Pro',
-				'image'      => SP_EA_URL . 'admin/img/offer-banner/bfcm-notice-2026.webp',
-				'link'       => 'https://easyaccordion.io/pricing/?utm_source=dashboard&utm_medium=ea_dealbutton&utm_campaign=bfcm26',
-				'post_types' => array( 'sp_easy_accordion', 'sp_accordion_faqs' ),
-			)
+		// On init: translations load too early before it.
+		add_action(
+			'init',
+			function () {
+				ShapedPlugin_Offer_Notice::register(
+					array(
+						'slug'       => 'easy-accordion-free',
+						'icon'       => SP_EA_URL . 'admin/img/offer-banner/offer-notice-icon.webp',
+						'post_types' => array( 'sp_easy_accordion', 'sp_accordion_faqs' ),
+						'campaign'   => array(
+							'id'       => 'holiday-2026',
+							'start'    => '2026-12-22T00:00:00-05:00',
+							'end'      => '2027-01-07T20:59:59-05:00', // 3h before the store sale ends.
+							'type'     => 'bar',
+							'name'     => 'Easy Accordion Pro',
+							'discount' => '50%',
+							'link'     => 'https://easyaccordion.io/pricing/?utm_source=dashboard&utm_medium=ea_dealbutton&utm_campaign=holiday27',
+							'strings'  => array(
+								'heading' => __( 'Holiday & New Year Sale:', 'easy-accordion-free' ),
+								/* translators: 1: Pro plugin name, 2: discount, e.g. 50% */
+								'message' => __( 'get %1$s at up to <strong>%2$s off</strong>.', 'easy-accordion-free' ),
+								'button'  => __( 'Upgrade now', 'easy-accordion-free' ),
+								'dismiss' => __( 'Dismiss this offer', 'easy-accordion-free' ),
+								'label'   => __( 'Holiday sale offer', 'easy-accordion-free' ),
+							),
+						),
+					)
+				);
+			}
 		);
 	}
 }

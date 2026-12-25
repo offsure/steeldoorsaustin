@@ -578,11 +578,21 @@ if ( ! class_exists( 'Blocks_Query' ) ) {
 			}
 			$block              = isset( $_GET['block'] ) ? sanitize_text_field( wp_unslash( $_GET['block'] ) ) : '';
 			$skip_cache_orderby = array( 'rand', 'most_viewed', 'most_liked', 'comment_count' );
-			if ( ( isset( $attributes['orderBy'] ) && in_array( $attributes['orderBy'], $skip_cache_orderby, true ) ) || ( ( ! empty( $block ) && $block == $block_id ) ) ) {
+			// ?block= skips the cache for editors only, never for any visitor.
+			$skip_by_param = ! empty( $block ) && $block == $block_id && current_user_can( 'edit_posts' ); // phpcs:ignore Universal.Operators.StrictComparisons.LooseEqual
+			if ( ( isset( $attributes['orderBy'] ) && in_array( $attributes['orderBy'], $skip_cache_orderby, true ) ) || $skip_by_param ) {
 				return self::post_query_frontend( $attributes, $block_id );
 			}
 
-			$transient_key = 'sp_eab_post_query_' . $block_id;
+			// Previews and unpublished posts are rendered but never cached: their block
+			// attributes are not public and must not replace what a published page shows.
+			$host_id = get_the_ID();
+			if ( is_preview() || ( $host_id && 'publish' !== get_post_status( $host_id ) ) ) {
+				return self::post_query_frontend( $attributes, $block_id );
+			}
+
+			// The block id alone is attribute-chosen and not unique: key on the query too.
+			$transient_key = 'sp_eab_post_query_' . md5( wp_json_encode( array( $block_id, $attributes, (int) $host_id, get_current_blog_id() ) ) );
 
 			// Track transient key.
 			$keys = get_option( 'sp_eab_post_transients', array() );

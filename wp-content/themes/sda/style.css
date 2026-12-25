@@ -116,6 +116,14 @@ footer{
 }
 footer a{ color:inherit; opacity:.8 }
 footer a:hover{ opacity:1 }
+.footer-areas{
+  text-align: center;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(255,255,255,.15);
+  line-height: 1.9;
+}
+.footer-areas__label{ opacity: .6; margin-right: .25rem; }
 
 /* Utilities */
 .object-fit-cover{ object-fit: cover; }
@@ -626,3 +634,179 @@ footer a:hover{ opacity:1 }
   color: #fff;
   border-color: #e63946;
 }
+/* ==========================================================================
+   Area pages (service areas + neighborhoods)
+   ========================================================================== */
+.area-hero{
+  position: relative;
+  padding: 150px 0 64px;
+  background-color: #1a1a1a;
+  background-size: cover;
+  background-position: center;
+}
+.area-hero::before{
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,.86) 0%, rgba(0,0,0,.68) 55%, rgba(0,0,0,.42) 100%);
+}
+.area-hero__inner{ position: relative; max-width: 1140px; }
+.area-hero .breadcrumb{ justify-content: flex-start; }
+.area-hero__title{
+  font-size: clamp(2rem, 4.4vw, 3.1rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -.02em;
+  max-width: 820px;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+.area-hero__subtitle{
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: rgba(255,255,255,.88);
+  max-width: 640px;
+  margin-bottom: 1.75rem;
+}
+.area-hero__actions{ display: flex; flex-wrap: wrap; gap: .75rem; }
+.area-hero__actions .btn{ padding: .8rem 1.5rem; border-radius: .6rem; font-size: 1rem; font-weight: 600; }
+
+.area-facts{ background: #111; color: #fff; border-top: 1px solid rgba(255,255,255,.08); }
+.area-facts__list{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.area-facts__list li{
+  padding: 1.15rem 1.25rem;
+  border-left: 1px solid rgba(255,255,255,.1);
+}
+.area-facts__list li:first-child{ border-left: 0; padding-left: 0; }
+.area-facts__list strong{ display: block; font-size: .98rem; font-weight: 600; }
+.area-facts__list span{ display: block; font-size: .85rem; color: rgba(255,255,255,.65); }
+
+.area-body{ font-size: 1.05rem; line-height: 1.75; color: #333; }
+.area-body > *:first-child{ margin-top: 0; }
+.area-body > p:first-child{ font-size: 1.2rem; line-height: 1.65; color: #111; }
+.area-body h2{
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  color: #111;
+  margin: 2.25rem 0 .75rem;
+}
+.area-body p{ margin-bottom: 1.1rem; }
+.area-body ul, .area-body ol{ padding-left: 1.25rem; margin-bottom: 1.25rem; }
+.area-body li{ margin-bottom: .5rem; }
+.area-body ul li::marker{ color: #e63946; }
+.area-body ol li::marker{ color: #e63946; font-weight: 700; }
+.area-body a{ color: #111; text-decoration: underline; text-decoration-color: #e63946; text-underline-offset: 3px; }
+.area-body a:hover{ color: #e63946; }
+.area-zips{
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  background: #f8f9fa;
+  border-left: 3px solid #e63946;
+  border-radius: 0 .5rem .5rem 0;
+  font-size: .95rem;
+}
+
+.area-quote{
+  position: sticky;
+  top: 100px;
+  background: #fff;
+  border: 1px solid #e5e7ea;
+  border-top: 4px solid #e63946;
+  border-radius: .75rem;
+  padding: 1.75rem;
+  box-shadow: 0 10px 34px rgba(0,0,0,.08);
+  scroll-margin-top: 100px;
+}
+.area-quote__title{ font-size: 1.4rem; font-weight: 700; margin-bottom: .4rem; color: #111; }
+.area-quote__lead{ color: #555; margin-bottom: 1.1rem; }
+.area-quote .wpcf7 p{ margin-bottom: .85rem; }
+.area-quote input[type="text"],
+.area-quote input[type="email"],
+.area-quote input[type="tel"],
+.area-quote select,
+.area-quote textarea{
+  width: 100%;
+  padding: .75rem .9rem;
+  border: 1px solid #cfd4d9;
+  border-radius: .5rem;
+  font-size: 1rem;
+  background: #fff;
+}
+.area-quote input:focus, .area-quote select:focus{ border-color: #111; outline: 0; box-shadow: none; }
+.area-quote .wpcf7-form-control-wrap.recaptcha{ display: block; margin-bottom: 1rem; }
+.area-quote .wpcf7-form-control-wrap.recaptcha .g-recaptcha > div{ max-width: 100%; }
+.area-quote input[type="submit"]{
+  width: 100%;
+  padding: .85rem 1rem;
+  border: 0;
+  border-radius: .5rem;
+  background: #e63946;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+.area-quote input[type="submit"]:hover{ background: #cf2f3c; }
+.area-quote__call{ text-align: center; color: #555; margin-top: .75rem; }
+.area-quote__call a{ color: #111; font-weight: 700; white-space: nowrap; }
+
+.area-product{ display: block; text-decoration: none; color: #111; }
+.area-product__media{
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: .6rem;
+  background: #e9ecef;
+}
+.area-product__media img{ width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.area-product:hover .area-product__media img{ transform: scale(1.04); }
+.area-product__name{ display: block; margin-top: .6rem; font-weight: 600; }
+.area-product:hover .area-product__name{ color: #e63946; }
+
+.area-faq__list{ max-width: 820px; margin: 0 auto; }
+.area-faq .accordion-item{ background: transparent; border: 0; margin-bottom: .6rem; }
+.area-faq .accordion-button{
+  background: #fff;
+  border: 1px solid #dfe3e6;
+  border-radius: .6rem !important;
+  font-weight: 600;
+  font-size: 1.02rem;
+  color: #111;
+  box-shadow: none;
+}
+.area-faq .accordion-button:not(.collapsed){ background: #fff; color: #111; border-color: #111; }
+.area-faq .accordion-body{ padding: 1rem 1.25rem .5rem; line-height: 1.7; color: #333; }
+
+.area-cta{ background: #111; padding: 4rem 0; }
+.area-cta p{ color: rgba(255,255,255,.75); }
+
+.area-mobile-bar{
+  position: fixed; left: 0; right: 0; bottom: 0;
+  z-index: 1030;
+  display: flex;
+  box-shadow: 0 -4px 16px rgba(0,0,0,.18);
+}
+.area-mobile-bar a{
+  flex: 1;
+  padding: .95rem .5rem;
+  text-align: center;
+  font-weight: 700;
+  text-decoration: none;
+}
+.area-mobile-bar__call{ background: #111; color: #fff; }
+.area-mobile-bar__quote{ background: #e63946; color: #fff; }
+
+@media (max-width: 991.98px){
+  .area-hero{ padding: 120px 0 44px; }
+  .area-hero__actions .btn{ flex: 1 1 100%; }
+  .area-facts__list{ grid-template-columns: repeat(2, 1fr); }
+  .area-facts__list li{ padding: .9rem .75rem; border-left: 0; border-top: 1px solid rgba(255,255,255,.1); }
+  .area-facts__list li:nth-child(-n+2){ border-top: 0; }
+  .area-facts__list li:first-child{ padding-left: .75rem; }
+  .area-quote{ position: static; }
+  .single-service_area footer, .single-neighborhood footer{ padding-bottom: 5rem !important; }
+}
+.area-hero .breadcrumb, .area-facts__list{ margin-left: 0; padding-left: 0; }
+.area-body ul, .area-body ol{ margin-left: 0; }

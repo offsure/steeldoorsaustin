@@ -253,7 +253,7 @@ class SP_Eap_Saved_Template_Widget extends \Elementor\Widget_Base {
 				if ( ! empty( $inline_style ) ) {
 					// Echo inline style for Elementor editor.
 					if ( \Elementor\Plugin::$instance->editor->is_edit_mode() ) {
-						echo '<style id="eap-elementor-dynamic-css-' . esc_attr( $template_id ) . '">' . $inline_style . '</style>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- CSS output is already escaped in the meta.
+						echo '<style id="eap-elementor-dynamic-css-' . esc_attr( $template_id ) . '">' . str_ireplace( '</style', '<\/style', $inline_style ) . '</style>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- CSS output is already escaped in the meta.
 					}
 				}
 			} else {

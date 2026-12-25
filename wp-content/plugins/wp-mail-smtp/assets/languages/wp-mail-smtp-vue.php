@@ -4,74 +4,74 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 $generated_i18n_strings = array(
-	// Reference: src/plugins/setup-wizard-helper-plugin.js:114
+	// Reference: src/plugins/setup-wizard-helper-plugin.js:115
 	__( 'Error Message:', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/mixins/connect-error-modal.js:32
 	// Reference: src/modules/setup-wizard/wizard.js:49
-	// Reference: src/plugins/setup-wizard-helper-plugin.js:131
+	// Reference: src/plugins/setup-wizard-helper-plugin.js:132
 	__( 'OK', 'wp-mail-smtp' ),
 
-	// Reference: src/plugins/setup-wizard-helper-plugin.js:136
+	// Reference: src/plugins/setup-wizard-helper-plugin.js:137
 	__( 'Heads up!', 'wp-mail-smtp' ),
 
-	// Reference: src/plugins/setup-wizard-helper-plugin.js:137
+	// Reference: src/plugins/setup-wizard-helper-plugin.js:138
 	__( 'Please fill out all the required fields to continue.', 'wp-mail-smtp' ),
 
-	// Reference: src/plugins/setup-wizard-helper-plugin.js:39
+	// Reference: src/plugins/setup-wizard-helper-plugin.js:40
 	__( 'Settings Updated', 'wp-mail-smtp' ),
 
-	// Reference: src/plugins/setup-wizard-helper-plugin.js:69
+	// Reference: src/plugins/setup-wizard-helper-plugin.js:70
 	__( 'Could Not Save Changes', 'wp-mail-smtp' ),
 
-	// Reference: src/plugins/setup-wizard-helper-plugin.js:93
+	// Reference: src/plugins/setup-wizard-helper-plugin.js:94
 	__( 'Return to Mailer Settings', 'wp-mail-smtp' ),
 
-	// Reference: src/plugins/setup-wizard-helper-plugin.js:98
+	// Reference: src/plugins/setup-wizard-helper-plugin.js:99
 	__( 'Whoops, we found an issue!', 'wp-mail-smtp' ),
 
-	// Reference: src/plugins/setup-wizard-helper-plugin.js:99
+	// Reference: src/plugins/setup-wizard-helper-plugin.js:100
 	__( 'It looks like something went wrong...', 'wp-mail-smtp' ),
 
-	// Reference: src/plugins/compatibility-plugin.js:16
+	// Reference: src/plugins/compatibility-plugin.js:17
 	/* Translators: Current PHP version and recommended PHP version. */
 	__( 'WP Mail SMTP has detected that your site is running an outdated, insecure version of PHP (%1$s), which could be putting your site at risk for being hacked. WordPress stopped supporting your PHP version in April, 2019. Updating to the recommended version (PHP %2$s) only takes a few minutes and will make your website significantly faster and more secure.', 'wp-mail-smtp' ),
 
-	// Reference: src/plugins/compatibility-plugin.js:18
+	// Reference: src/plugins/compatibility-plugin.js:19
 	__( 'Yikes! PHP Update Required', 'wp-mail-smtp' ),
 
-	// Reference: src/plugins/compatibility-plugin.js:20
+	// Reference: src/plugins/compatibility-plugin.js:21
 	/* Translators: Current PHP version and recommended PHP version. */
 	__( 'WP Mail SMTP has detected that your site is running an outdated, insecure version of PHP (%1$s). Some mailers require at least PHP version 5.6. Updating to the recommended version (PHP %2$s) only takes a few minutes and will make your website significantly faster and more secure.', 'wp-mail-smtp' ),
 
-	// Reference: src/plugins/compatibility-plugin.js:22
+	// Reference: src/plugins/compatibility-plugin.js:23
 	__( 'Yikes! WordPress Update Required', 'wp-mail-smtp' ),
 
-	// Reference: src/plugins/compatibility-plugin.js:24
+	// Reference: src/plugins/compatibility-plugin.js:25
 	/* Translators: Current WordPress version. */
 	__( 'WP Mail SMTP has detected that your site is running an outdated version of WordPress (%s). WP Mail SMTP requires at least WordPress version 4.9.', 'wp-mail-smtp' ),
 
-	// Reference: src/plugins/compatibility-plugin.js:34
+	// Reference: src/plugins/compatibility-plugin.js:35
 	__( 'Return to Plugin Settings', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/settings/store/actions.js:102
+	// Reference: src/modules/settings/store/actions.js:103
 	__( 'It looks like we can\'t load oAuth redirect.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/settings/store/actions.js:11
+	// Reference: src/modules/settings/store/actions.js:12
 	__( 'It looks like we can\'t load existing settings.', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/settings/api/index.js:298
-	// Reference: src/modules/settings/store/actions.js:111
+	// Reference: src/modules/settings/store/actions.js:112
 	__( 'It looks like we can\'t load oAuth connected data.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/settings/store/actions.js:136
+	// Reference: src/modules/settings/store/actions.js:137
 	__( 'It looks like we can\'t remove oAuth connection.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/settings/store/actions.js:31
+	// Reference: src/modules/settings/store/actions.js:32
 	__( 'It looks like we can\'t retrieve the Amazon SES Identities.', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/settings/api/index.js:84
-	// Reference: src/modules/settings/store/actions.js:40
+	// Reference: src/modules/settings/store/actions.js:41
 	__( 'It looks like we can\'t register the Amazon SES Identity.', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/api/index.js:16
@@ -144,10 +144,11 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:15
 	__( 'Make sure you\'re getting the most out of WP Mail SMTP. Just check all of the features you\'d like to use, and we\'ll go ahead and enable those for you.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:16
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepConfigureMailer.vue:15
 	__( 'Save and Continue', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:17
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepConfigureMailer.vue:16
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:18
 	__( 'Previous Step', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:214
@@ -171,22 +172,22 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:23
 	__( 'Create beautiful contact forms with just a few clicks.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:24
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:23
 	__( 'Detailed Email Logs', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:25
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:31
 	__( 'Keep records of every email that\'s sent out from your website.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:26
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:34
 	__( 'Instant Email Alerts', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:27
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:35
 	__( 'Get notifications via email, SMS, Slack, or webhook when emails fail to send.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:28
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:36
 	__( 'Complete Email Reports', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:29
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:37
 	__( 'See the delivery status, track opens and clicks, and create deliverability graphs.', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:30
@@ -195,16 +196,16 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:31
 	__( 'Get statistics about emails you\'ve sent.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:32
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:22
 	__( 'Manage Default Notifications', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:33
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:32
 	__( 'Control which email notifications your WordPress site sends.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:34
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:21
 	__( 'Multisite Network Settings', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:35
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:33
 	__( 'Save time with powerful WordPress Multisite controls.', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Mailgun.vue:14
@@ -213,7 +214,6 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Mailgun.vue:15
 	__( 'Domain Name', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/AmazonSES.vue:18
 	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/SparkPost.vue:15
 	__( 'Region', 'wp-mail-smtp' ),
 
@@ -229,44 +229,28 @@ $generated_i18n_strings = array(
 	/* Translators: Link to the Mailgun documentation. */
 	__( 'Define which endpoint you want to use for sending messages. If you are operating under EU laws, you may be required to use EU region. %1$sMore information%2$s on Mailgun.com.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/AmazonSES.vue:21
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Postmark.vue:19
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/SparkPost.vue:18
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Sendgrid.vue:22
 	__( 'From Name', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/AmazonSES.vue:22
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Postmark.vue:20
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/SparkPost.vue:19
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Sendgrid.vue:23
 	__( 'Force From Name', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/AmazonSES.vue:23
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Postmark.vue:21
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/SparkPost.vue:20
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Sendgrid.vue:24
 	__( 'From Email', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/AmazonSES.vue:24
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Postmark.vue:22
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/SparkPost.vue:21
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Sendgrid.vue:25
 	__( 'Force From Email', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/AmazonSES.vue:25
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Postmark.vue:23
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/SparkPost.vue:22
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Sendgrid.vue:26
 	__( 'If enabled, the From Name setting above will be used for all emails, ignoring values set by other plugins.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/AmazonSES.vue:26
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Postmark.vue:24
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/SparkPost.vue:23
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Sendgrid.vue:27
 	__( 'If enabled, the From Email setting above will be used for all emails, ignoring values set by other plugins.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/AmazonSES.vue:27
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Postmark.vue:25
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/SparkPost.vue:24
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Sendgrid.vue:28
 	__( 'The name that emails are sent from.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/AmazonSES.vue:28
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Postmark.vue:26
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/SparkPost.vue:25
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Sendgrid.vue:29
 	__( 'The email address that emails are sent from.', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Mailgun.vue:31
@@ -281,7 +265,7 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/Steps.vue:12
 	__( 'Close and exit the Setup Wizard', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/SparkPost.vue:14
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Sendgrid.vue:13
 	__( 'API Key', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Sendgrid.vue:14
@@ -346,10 +330,10 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepConfigurationFailure.vue:13
 	__( 'Start Troubleshooting', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepConfigurationFailure.vue:14
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepConfigurationSuccess.vue:23
 	__( 'Send us Feedback', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepConfigurationFailure.vue:15
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepConfigurationSuccess.vue:24
 	__( 'Finish Setup', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepImport.vue:12
@@ -361,7 +345,7 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepImport.vue:14
 	__( 'Import Data and Continue', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepImport.vue:15
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:17
 	__( 'Skip this Step', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepImport.vue:20
@@ -450,16 +434,16 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Zoho.vue:17
 	__( 'The data center location used by your Zoho account.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Zoho.vue:18
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Gmail.vue:17
 	__( 'Client ID', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Zoho.vue:19
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Gmail.vue:18
 	__( 'Client Secret', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Zoho.vue:20
 	__( 'Redirect URI', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Zoho.vue:21
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Gmail.vue:20
 	__( 'Authorization', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Zoho.vue:26
@@ -525,7 +509,7 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepConfigurationSuccess.vue:22
 	__( 'Send a Test Email', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:186
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:202
 	/* Translators: Different bold styles and discount value (%5$s). */
 	__( '%1$sBonus:%2$s You can upgrade to the Pro plan and %3$ssave %5$s today%4$s, automatically applied at checkout.', 'wp-mail-smtp' ),
 
@@ -665,10 +649,10 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepChooseMailer.vue:89
 	__( 'Microsoft 365 / Outlook', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:105
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:121
 	__( 'Successful Upgrade!', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:105
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:121
 	__( 'Upgrade Failed!', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:13
@@ -681,16 +665,16 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:16
 	__( 'Continue', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:181
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:197
 	__( 'Would you like to purchase the following features now?', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:182
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:198
 	__( 'These features are available as part of WP Mail SMTP Pro plan.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:197
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:213
 	__( 'Purchase Now', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:198
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:214
 	__( 'I\'ll do it later', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:20
@@ -707,13 +691,13 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:27
 	__( 'Enter your license key below to unlock plugin updates!', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Outlook.vue:43
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:28
 	__( 'Verify License Key', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:28
 	__( 'Connect', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Outlook.vue:44
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:29
 	__( 'The License Key format is incorrect. Please enter a valid key and try again.', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:30
@@ -722,16 +706,16 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:38
 	__( 'Pro badge', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Outlook.vue:42
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:39
 	__( 'License key input', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Outlook.vue:41
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:40
 	__( 'Paste your license key here', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Outlook.vue:131
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:76
 	__( 'Successful Verification!', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Outlook.vue:141
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:86
 	__( 'Verification Error!', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Gmail.vue:19
@@ -935,16 +919,16 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/components/steps/WizardStepPluginFeatures.vue:25
 	__( 'Improve your SEO rankings with the All in One SEO plugin.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Outlook.vue:15
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Gmail.vue:15
 	__( 'One-Click Setup', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Gmail.vue:16
 	__( 'Provides a quick and easy way to connect to Google that doesn\'t require creating your own app.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Outlook.vue:22
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Gmail.vue:30
 	__( 'Enabled', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Outlook.vue:23
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Gmail.vue:31
 	__( 'Disabled', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/settings/components/input/SettingsOAuthConnection.vue:24
@@ -953,7 +937,7 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/settings/components/input/SettingsOAuthConnection.vue:129
 	__( 'There was an error while processing the authentication request.', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Outlook.vue:132
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Gmail.vue:156
 	__( 'Now you can continue mailer configuration.', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Gmail.vue:40
@@ -1127,11 +1111,11 @@ $generated_i18n_strings = array(
 	// Reference: src/modules/setup-wizard/components/SendlayerQuickConnectCard.vue:25
 	__( 'Takes about 2 mins', 'wp-mail-smtp' ),
 
-	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/AmazonSES.vue:39
+	// Reference: src/modules/setup-wizard/components/steps/configure-mailer/Gmail.vue:48
 	__( 'Dismiss this notice', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/settings/components/input/SettingsInputNumber.vue:65
-	// Reference: src/modules/settings/components/input/SettingsInputSelect.vue:39
+	// Reference: src/modules/settings/components/input/SettingsInputRadio.vue:34
 	// Reference: src/modules/settings/components/input/SettingsInputSwitch.vue:40
 	// Reference: src/modules/settings/components/input/SettingsInputText.vue:70
 	/* Translators: Constant name. */
@@ -1152,6 +1136,15 @@ $generated_i18n_strings = array(
 	__( '%s is a PRO Feature', 'wp-mail-smtp' ),
 
 	// Reference: src/modules/setup-wizard/mixins/connect-error-modal.js:18
-	__( 'Copy', 'wp-mail-smtp' )
+	__( 'Copy', 'wp-mail-smtp' ),
+
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:105
+	__( 'WP Mail SMTP Pro is installed', 'wp-mail-smtp' ),
+
+	// Reference: src/modules/setup-wizard/components/steps/WizardStepLicense.vue:109
+	__( 'Activate WP Mail SMTP Pro', 'wp-mail-smtp' ),
+
+	// Reference: src/modules/setup-wizard/mixins/connect-error-modal.js:44
+	__( 'The error code has been copied to your clipboard.', 'wp-mail-smtp' )
 );
 /* THIS IS THE END OF THE GENERATED FILE */

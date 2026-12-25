@@ -132,10 +132,16 @@ class Sp_Easy_Accordion_Shortcode_Widget extends \Elementor\Widget_Base {
 			return;
 		}
 
-		$generator_id = $sp_wcsp_shortcode;
+		$generator_id = absint( $sp_wcsp_shortcode );
 
 		if ( \Elementor\Plugin::$instance->editor->is_edit_mode() ) {
 			$post_id = $generator_id;
+			// Same checks as the [sp_easyaccordion] shortcode: a group, visible to this user, not password protected.
+			if ( ! $post_id || 'sp_easy_accordion' !== get_post_type( $post_id ) || 'trash' === get_post_status( $post_id )
+				|| ( 'publish' !== get_post_status( $post_id ) && ! current_user_can( 'read_post', $post_id ) )
+				|| post_password_required( $post_id ) ) {
+				return;
+			}
 			// Content Accordion.
 			$settings           = get_option( 'sp_eap_settings' );
 			$upload_data        = get_post_meta( $post_id, 'sp_eap_upload_options', true );

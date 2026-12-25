@@ -195,6 +195,11 @@ function sda_register_service_area_cpt() {
 add_action( 'init', 'sda_register_service_area_cpt' );
 
 /**
+ * Local SEO: priority areas, titles, schema, internal links, Circle C
+ */
+require_once get_stylesheet_directory() . '/inc/local-seo.php';
+
+/**
  * Flush rewrite rules once after CPT registration
  */
 function sda_maybe_flush_rewrites() {

@@ -56,7 +56,7 @@ WPMailSMTP.Admin.Settings = WPMailSMTP.Admin.Settings || ( function( document, w
 			$( '#screen-meta-links, #screen-meta' ).prependTo( '#wp-mail-smtp-header-temp' ).show();
 
 			app.bindActions();
-			var removableQueryParams = [ 'sendlayer_quick_connect_result', 'sendlayer_quick_connect_disconnect_result', 'wp_mail_smtp_upgraded' ];
+			var removableQueryParams = [ 'sendlayer_quick_connect_result', 'sendlayer_quick_connect_disconnect_result', 'wp_mail_smtp_upgraded', 'success' ];
 
 			if ( ! $( '.wp-mail-smtp-tab-tools-debug-events' ).length ) {
 				removableQueryParams.push( 'debug_event_id' );
@@ -213,6 +213,8 @@ WPMailSMTP.Admin.Settings = WPMailSMTP.Admin.Settings || ( function( document, w
 				target.select();
 				document.execCommand( 'Copy' );
 
+				wp.a11y.speak( wp_mail_smtp.a11y.url_copied );
+
 				var $buttonIcon = $( this ).find( '.dashicons' );
 
 				$buttonIcon
@@ -332,12 +334,12 @@ WPMailSMTP.Admin.Settings = WPMailSMTP.Admin.Settings || ( function( document, w
 
 					if ( isHidden ) {
 						$panel.prop( 'hidden', false ).hide().slideDown( 200 );
-						$btn.text( hideLabel );
+						$btn.text( hideLabel ).attr( 'aria-expanded', 'true' );
 					} else {
 						$panel.slideUp( 200, function() {
 							$panel.prop( 'hidden', true );
 						} );
-						$btn.text( showLabel );
+						$btn.text( showLabel ).attr( 'aria-expanded', 'false' );
 					}
 				}
 			);
@@ -373,6 +375,7 @@ WPMailSMTP.Admin.Settings = WPMailSMTP.Admin.Settings || ( function( document, w
 					var afterCopy = function() {
 						$glyph.removeClass( copyClass ).addClass( doneClass );
 						$tooltip.prop( 'hidden', false );
+						wp.a11y.speak( $tooltip.text() );
 
 						setTimeout(
 							function() {
@@ -584,6 +587,7 @@ WPMailSMTP.Admin.Settings = WPMailSMTP.Admin.Settings || ( function( document, w
 						$btn
 							.removeClass( 'wp-mail-smtp-btn-loading status-download' )
 							.addClass( 'status-inactive' )
+							.attr( 'data-control', 'activate_partner_plugin' )
 							.prop( 'disabled', false )
 							.text( strings.activate );
 
@@ -603,6 +607,7 @@ WPMailSMTP.Admin.Settings = WPMailSMTP.Admin.Settings || ( function( document, w
 
 					if ( settingsUrl ) {
 						$btn
+							.attr( 'data-control', 'set_up_partner_plugin' )
 							.prop( 'disabled', false )
 							.text( strings.setup_now );
 
@@ -689,6 +694,7 @@ WPMailSMTP.Admin.Settings = WPMailSMTP.Admin.Settings || ( function( document, w
 						$link
 							.removeClass( 'wp-mail-smtp-link-loading status-download' )
 							.addClass( 'status-inactive' )
+							.attr( 'data-control', 'activate_partner_plugin' )
 							.css( 'pointer-events', '' )
 							.text( activateLabel );
 
@@ -934,7 +940,7 @@ WPMailSMTP.Admin.Settings = WPMailSMTP.Admin.Settings || ( function( document, w
 			 * @since 4.10.0
 			 *
 			 * @param {string}   licenseKey        The key to validate and upgrade with.
-			 * @param {Function} onFailureCallback Receives the message to show the reader.
+			 * @param {Function} onFailureCallback Receives the message to show the reader, empty when there is none.
 			 */
 			requestUpgradeUrl: function( licenseKey, onFailureCallback ) {
 
@@ -945,6 +951,12 @@ WPMailSMTP.Admin.Settings = WPMailSMTP.Admin.Settings || ( function( document, w
 					redirect: window.location.href,
 				} )
 					.done( function( response ) {
+
+						if ( response.success && response.data.plugins_page_url ) {
+							onFailureCallback( '' );
+							app.upgradeModal.openProInstalledModal( response.data.message, response.data.plugins_page_url );
+							return;
+						}
 
 						if ( response.success ) {
 							window.location.href = response.data.url;
@@ -1014,9 +1026,49 @@ WPMailSMTP.Admin.Settings = WPMailSMTP.Admin.Settings || ( function( document, w
 						function( message ) {
 
 							$submitButton.removeClass( 'wp-mail-smtp-btn-loading' );
-							app.pluginInstall.showErrorModal( message );
+
+							if ( message ) {
+								app.pluginInstall.showErrorModal( message );
+							}
 						}
 					);
+				} );
+			},
+
+			/**
+			 * Point a reader who already has Pro uploaded at the Plugins screen.
+			 *
+			 * @since 4.10.4
+			 *
+			 * @param {string} message        The message to show.
+			 * @param {string} pluginsPageUrl The Plugins screen URL.
+			 */
+			openProInstalledModal: function( message, pluginsPageUrl ) {
+
+				var strings = wp_mail_smtp.pro_installed_modal;
+
+				// The upgrade modal is a dialog too, and would stay on top of this one.
+				$.each( jconfirm.instances, ( index, instance ) => instance.close() );
+
+				$.alert( {
+					title: strings.title,
+					content: $( '<p />' ).text( message ),
+					icon: 'wpms:icon-[fa6-solid--circle-check] wpms:inline-block wpms:w-[42px] wpms:h-[42px] wpms:text-[var(--wpms-text-success)]',
+					type: 'green',
+					boxWidth: '450px',
+					closeIcon: true,
+					backgroundDismiss: true,
+					escapeKey: true,
+					buttons: {
+						confirm: {
+							text: strings.button,
+							btnClass: 'btn-confirm',
+							keys: [ 'enter' ],
+							action: () => {
+								window.location.href = pluginsPageUrl;
+							},
+						},
+					},
 				} );
 			},
 
@@ -1099,7 +1151,9 @@ WPMailSMTP.Admin.Settings = WPMailSMTP.Admin.Settings || ( function( document, w
 								var code   = $btn.siblings( 'code' ).text();
 
 								if ( navigator.clipboard ) {
-									navigator.clipboard.writeText( code );
+									void navigator.clipboard.writeText( code ).then( function() {
+										wp.a11y.speak( wp_mail_smtp.a11y.error_code_copied );
+									} );
 								}
 
 								$btn.find( '.wp-mail-smtp-error-code-box__icon-copy' ).hide();
@@ -1136,6 +1190,9 @@ WPMailSMTP.Admin.Settings = WPMailSMTP.Admin.Settings || ( function( document, w
 						connect_args: connectArgs || {}, // eslint-disable-line camelcase
 					}, function( response ) { // eslint-disable-line complexity
 						if ( response.success && response.data.redirect_url ) {
+
+							// The return trip saves the SendLayer mailer itself, so an unsaved mailer switch is not lost.
+							app.pluginSettingsChanged = false;
 							window.location.href = response.data.redirect_url;
 						} else {
 							var message   = response.data && response.data.message ? response.data.message : wp_mail_smtp.generic_error;

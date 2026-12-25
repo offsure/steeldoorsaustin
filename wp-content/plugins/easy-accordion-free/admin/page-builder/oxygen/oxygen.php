@@ -150,7 +150,7 @@ class EasyAccordionOxygenElement extends OxyEl {
 	 * @return statement
 	 */
 	public function render( $options, $defaults, $content ) {
-		$template_id = $options['template_id'] ?? '';
+		$template_id = absint( $options['template_id'] ?? 0 );
 
 		$is_ajax_render = isset( $_GET['action'] ) && strpos( sanitize_key( $_GET['action'] ), 'oxy_render_oxy' ) !== false;
 

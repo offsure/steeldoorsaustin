@@ -201,6 +201,12 @@ class FAQ_Sources {
 			return null;
 		}
 
+		// read_post passes password-protected posts and any published post of a non-public
+		// type (coupons...): those only for users who can edit the post.
+		if ( ! current_user_can( 'edit_post', $post_id ) && ( '' !== (string) $post->post_password || ! \ShapedPlugin\EasyAccordion\Blocks\Includes\Utils\EAB_Utils::viewable_post_type( $post->post_type ) || ! is_post_status_viewable( $post->post_status ) ) ) {
+			return null;
+		}
+
 		$type  = get_post_type_object( $post->post_type );
 		$title = html_entity_decode( wp_strip_all_tags( get_the_title( $post ) ), ENT_QUOTES, 'UTF-8' );
 		$parts = array( $title );

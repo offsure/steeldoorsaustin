@@ -127,7 +127,8 @@ class SP_EA_Front_Scripts {
 		// If multiple shortcode found in the page.
 		if ( is_array( $found_generator_id ) ) {
 			foreach ( $found_generator_id  as $accordion_id ) {
-				if ( $accordion_id && is_numeric( $accordion_id ) && get_post_status( $accordion_id ) !== 'trash' ) {
+				// Only groups the visitor may see: published, or readable by the current user.
+				if ( $accordion_id && is_numeric( $accordion_id ) && get_post_status( $accordion_id ) !== 'trash' && ( 'publish' === get_post_status( $accordion_id ) || current_user_can( 'read_post', $accordion_id ) ) ) {
 					$shortcode_data = get_post_meta( $accordion_id, 'sp_eap_shortcode_options', true );
 					include SP_EA_PATH . 'public/partials/dynamic-style.php';
 				}
@@ -150,9 +151,9 @@ class SP_EA_Front_Scripts {
 				box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25) !important;
 			}';
 		}
-		// Google font enqueue dequeue check.
+		// Group settings and custom CSS end up inside a <style> element: no markup may survive.
 		$dynamic_style = array(
-			'dynamic_css' => $ea_dynamic_css,
+			'dynamic_css' => wp_strip_all_tags( $ea_dynamic_css ),
 		);
 		return $dynamic_style;
 	}

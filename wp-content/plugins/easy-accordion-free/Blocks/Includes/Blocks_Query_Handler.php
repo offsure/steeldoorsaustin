@@ -36,6 +36,12 @@ class Blocks_Query_Handler {
 		$order_by        = $query_data['orderBy'] ?? 'date';
 		$order_direction = $query_data['orderDirection'] ?? 'DESC';
 		$item_per_page   = (int) ( $query_data['itemPerPage'] ?? 5 );
+
+		// Block attributes and AJAX input are user controlled: never an unbounded query
+		// (-1 or 0 means "all", which becomes the cap).
+		$max_limit     = max( 1, (int) apply_filters( 'sp_eab_post_query_max_limit', 100 ) );
+		$post_limit    = $post_limit > 0 ? min( $post_limit, $max_limit ) : $max_limit;
+		$item_per_page = $item_per_page > 0 ? min( $item_per_page, $max_limit ) : $max_limit;
 		$current_page    = max( 1, (int) ( $query_data['currentPage'] ?? 1 ) );
 
 		$multiple_post_type = array( $post_type );
@@ -87,7 +93,13 @@ class Blocks_Query_Handler {
 				'total_pages' => $total_pages,
 			);
 		}
-		$wp_query_data = new \WP_Query( $args );
+		// The query above already holds these posts: no second run.
+		// Media inherit their parent's status, which WP_Query does not check: drop files
+		// attached to posts that are not public.
+		if ( in_array( 'attachment', $multiple_post_type, true ) ) {
+			$wp_query_data->posts      = array_values( array_filter( $wp_query_data->posts, 'is_post_publicly_viewable' ) );
+			$wp_query_data->post_count = count( $wp_query_data->posts );
+		}
 
 		return array(
 			'the_query'   => $wp_query_data,

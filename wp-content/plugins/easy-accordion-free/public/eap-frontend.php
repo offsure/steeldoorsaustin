@@ -93,6 +93,7 @@ class SP_EAP_FRONTEND {
 		$args          = array(
 			'post_type'           => 'sp_accordion_faqs',
 			'post_status'         => 'publish',
+			'has_password'        => false,
 			'ignore_sticky_posts' => $ignore_sticky,
 			'fields'              => 'ids',
 			'posts_per_page'      => -1,
@@ -210,6 +211,11 @@ class SP_EAP_FRONTEND {
 
 		// Only render published accordion groups, unless the current user can read the post.
 		if ( 'publish' !== get_post_status( $post_id ) && ! current_user_can( 'read_post', $post_id ) ) {
+			return '';
+		}
+
+		// A password-protected group stays hidden until its password is entered.
+		if ( post_password_required( $post_id ) ) {
 			return '';
 		}
 

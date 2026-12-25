@@ -460,8 +460,9 @@ class Block_Dynamic_Style {
 			) {
 				$blocks = parse_blocks( $ea_post_content );
 				foreach ( $blocks as $key => $value ) {
-					if ( isset( $value['attrs']['ref'] ) && ! empty( $value['attrs']['ref'] ) ) {
-						$reusable_id[] = $value['attrs']['ref'];
+					// A synced pattern's id, used as a file name: digits only.
+					if ( isset( $value['attrs']['ref'] ) && 'core/block' === $value['blockName'] && absint( $value['attrs']['ref'] ) ) {
+						$reusable_id[] = absint( $value['attrs']['ref'] );
 					}
 					// Recursively check inner blocks.
 					if ( ! empty( $value['innerBlocks'] ) ) {
@@ -508,8 +509,8 @@ class Block_Dynamic_Style {
 		$reusable_id = array();
 		if ( ! empty( $blocks ) ) {
 			foreach ( $blocks as $key => $value ) {
-				if ( isset( $value['attrs']['ref'] ) && ! empty( $value['attrs']['ref'] ) ) {
-					$reusable_id[] = $value['attrs']['ref'];
+				if ( isset( $value['attrs']['ref'] ) && 'core/block' === $value['blockName'] && absint( $value['attrs']['ref'] ) ) {
+					$reusable_id[] = absint( $value['attrs']['ref'] );
 				}
 				// Recursively check inner blocks.
 				if ( ! empty( $value['innerBlocks'] ) ) {
@@ -531,8 +532,8 @@ class Block_Dynamic_Style {
 	private function get_reusable_ids_from_blocks( $blocks ) {
 		$reusable_ids = array();
 		foreach ( $blocks as $block ) {
-			if ( isset( $block['attrs']['ref'] ) && ! empty( $block['attrs']['ref'] ) && 'core/block' === $block['blockName'] ) {
-				$reusable_ids[] = $block['attrs']['ref'];
+			if ( isset( $block['attrs']['ref'] ) && 'core/block' === $block['blockName'] && absint( $block['attrs']['ref'] ) ) {
+				$reusable_ids[] = absint( $block['attrs']['ref'] );
 			}
 			if ( ! empty( $block['innerBlocks'] ) ) {
 				$inner_ids    = $this->get_reusable_ids_from_blocks( $block['innerBlocks'] );
@@ -896,6 +897,8 @@ class Block_Dynamic_Style {
 	 * @return string
 	 */
 	private function get_css_file_name( $id ) {
+		// Post ids only: a non-numeric id must never reach the file path.
+		$id = absint( $id );
 		return "sp-eab-style-$id.css";
 	}
 

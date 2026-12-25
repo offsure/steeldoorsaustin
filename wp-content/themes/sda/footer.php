@@ -7,6 +7,9 @@
 ?>
 
 <footer class="py-4 border-top small">
+  <div class="container">
+    <?php sda_footer_area_links(); ?>
+  </div>
   <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
     
     <!-- Site Info -->

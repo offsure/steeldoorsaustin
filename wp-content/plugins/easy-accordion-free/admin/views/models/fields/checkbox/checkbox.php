@@ -95,7 +95,7 @@ if ( ! class_exists( 'SP_EAP_Field_checkbox' ) ) {
 
 				echo '<label class="eapro-checkbox">';
 				// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-				echo '<input type="hidden" name="' . esc_attr( $this->field_name() ) . '" value="' . $this->value . '" class="eapro--input"' . $this->field_attributes() . '/>';
+				echo '<input type="hidden" name="' . esc_attr( $this->field_name() ) . '" value="' . esc_attr( $this->value ) . '" class="eapro--input"' . $this->field_attributes() . '/>';
 				echo '<input type="checkbox" name="_pseudo" class="eapro--checkbox"' . esc_attr( checked( $this->value, 1, false ) ) . '/>';
 				echo ( ! empty( $this->field['label'] ) ) ? ' ' . esc_attr( $this->field['label'] ) : '';
 				echo '</label>';

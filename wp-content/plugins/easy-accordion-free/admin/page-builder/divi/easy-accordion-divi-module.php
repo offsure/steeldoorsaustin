@@ -111,6 +111,8 @@ function eap_template_divi_modules() {
 				</div>';
 			}
 
+			$template_id = absint( $template_id );
+
 			// Get template post.
 			$template_post = get_post( $template_id );
 			if ( ! EAP_Saved_Templates::is_renderable_template( $template_post ) ) {

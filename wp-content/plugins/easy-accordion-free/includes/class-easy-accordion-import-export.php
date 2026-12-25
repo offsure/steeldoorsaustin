@@ -194,12 +194,16 @@ class Easy_Accordion_Import_Export {
 			return absint( $attachment_id );
 		}
 
-		$http     = new \WP_Http();
-		$response = $http->request( $url );
-		if ( is_wp_error( $response ) || 200 !== $response['response']['code'] ) {
+		// The URL comes from the import file: http(s) only, and never a private or local
+		// address (wp_safe_remote_get() checks the host and every redirect).
+		if ( ! wp_http_validate_url( $url ) ) {
 			return false;
 		}
-		$upload = wp_upload_bits( basename( $url ), null, $response['body'] );
+		$response = wp_safe_remote_get( $url, array( 'timeout' => 30 ) );
+		if ( is_wp_error( $response ) || 200 !== wp_remote_retrieve_response_code( $response ) ) {
+			return false;
+		}
+		$upload = wp_upload_bits( basename( $url ), null, wp_remote_retrieve_body( $response ) );
 		if ( ! empty( $upload['error'] ) ) {
 			return false;
 		}
@@ -209,7 +213,7 @@ class Easy_Accordion_Import_Export {
 		$file_type = wp_check_filetype( $file_name, null );
 
 		// Double-check MIME type & restrict to safe file types (images only, here).
-		if ( empty( $file_type['type'] ) || ! wp_match_mime_types( 'image', $file_type['type'] ) ) {
+		if ( empty( $file_type['type'] ) || ! wp_match_mime_types( 'image', $file_type['type'] ) || ! wp_getimagesize( $file_path ) ) {
 			// Delete the invalid file immediately.
 			wp_delete_file( $file_path );
 			return false;
@@ -467,7 +471,8 @@ class Easy_Accordion_Import_Export {
 			);
 		}
 
-		$allow_special_tags = isset( $_POST['allowSpecialTags'] ) ? sanitize_text_field( wp_unslash( $_POST['allowSpecialTags'] ) ) : ''; // Use this option to allow special tags (e.g., iframe, video).
+		// Use this option to allow special tags (e.g., iframe, video): only for users who may post unfiltered HTML.
+		$allow_special_tags = isset( $_POST['allowSpecialTags'] ) && current_user_can( 'unfiltered_html' ) ? sanitize_text_field( wp_unslash( $_POST['allowSpecialTags'] ) ) : '';
 		$accordions         = $allow_special_tags ? $decoded_data['accordion'] : wp_kses_post_deep( $decoded_data['accordion'] );
 		$status             = $this->import( $accordions );
 
